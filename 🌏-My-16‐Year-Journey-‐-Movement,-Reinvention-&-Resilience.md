@@ -8,7 +8,7 @@ I started in manufacturing engineering, moved through quality and supply chain, 
 
 Careers are landscapes, not ladders.
 You climb, you fall, you rebuild.
-You move across countries, industries, and identities — and every chapter adds depth to your craft and character.
+You move across countries, industries, and identities - and every chapter adds depth to your craft and character.
 
 Today, I stand as a Product Engineering & Technical Product Management Leader who has built enterprise platforms, global operating models, customer discovery systems, modernization programs, and high‑performing teams.
 
