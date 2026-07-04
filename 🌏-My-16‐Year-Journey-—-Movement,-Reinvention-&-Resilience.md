@@ -1,5 +1,5 @@
 Welcome to the Dona-Odyssey wiki!
-🌏 My 16-Year Journey — Movement, Reinvention & Resilience
+🌏 My 16-Year Journey - Movement, Reinvention & Resilience
 
 For sixteen years, my career has taken me across India, the UK, the United States, and back home again. I’ve worked in manufacturing plants, automotive labs, supply chain networks, and global tech organizations. My path has been shaped by movement, disruption, reinvention, and an unwavering love for product management.
 
@@ -7,6 +7,6 @@ I started in manufacturing engineering, moved through quality and supply chain, 
 
 Through every country, every transition, every reinvention — one truth stayed constant: **I will always be in love with product management.**
 
-As Steve Jobs said, *“You can’t connect the dots looking forward; you can only connect them looking backward.”* Looking back, every dot — every move, every disruption, every rebuild — has shaped who I am today.
+As Steve Jobs said, *“You can’t connect the dots looking forward; you can only connect them looking backward.”* Looking back, every dot — every move, every disruption, every rebuild - has shaped who I am today.
 
 And I’m still moving forward.
