@@ -12,7 +12,7 @@ You move across countries, industries, and identities - and every chapter adds d
 
 Today, I stand as a Product Engineering & Technical Product Management Leader who has built enterprise platforms, global operating models, customer discovery systems, modernization programs, and high‑performing teams.
 
-But more importantly, I stand as someone who keeps moving forward - with resilience, clarity, and purpose.Through every country, every transition, every reinvention - one truth stayed constant: **I will always be in love with product management.**
+But more importantly, I stand as someone who keeps moving forward - with resilience, clarity, and purpose. Through every country, every transition, every reinvention - one truth stayed constant: **I will always be in love with product management.**
 
 As Steve Jobs said, *“You can’t connect the dots looking forward; you can only connect them looking backward.”* Looking back, every dot — every move, every disruption, every rebuild - has shaped who I am today.
 
