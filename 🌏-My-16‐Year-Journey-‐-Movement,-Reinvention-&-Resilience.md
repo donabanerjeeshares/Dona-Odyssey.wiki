@@ -1,5 +1,4 @@
 Welcome to the Dona-Odyssey wiki!
-🌏 My 16-Year Journey - Movement, Reinvention & Resilience
 
 For sixteen years, my career has taken me across India, the UK, the United States, and back home again. I’ve worked in manufacturing plants, automotive labs, supply chain networks, and global tech organizations. My path has been shaped by movement, disruption, reinvention, and an unwavering love for product management.
 
