@@ -65,7 +65,6 @@ This became the foundation for **predictive governance**, not reactive reporting
 ---
 
 ## ⭐ **Complexities & Ambiguities I Navigated**
-
 - Adoption and business value metrics were not readily available
 - Resistance to creating a critical product list
 - Cost data validation challenges
