@@ -1,6 +1,6 @@
 ## ⭐ **SBI: AI‑Driven Incident Intelligence for Network Observability & Provisioning**
 
-### **S — Situation**  
+## **Situation**  
 During P1/P2 incidents across **Radiance** (observability) and **Provigenius** (provisioning), engineers needed **instant clarity** on logs, metrics, anomalies, and workflow status.  
 The existing process was slow and fragmented:
 
@@ -11,9 +11,7 @@ The existing process was slow and fragmented:
 
 This slowed down triage and increased MTTR. The platform needed an **AI intelligence layer** to accelerate diagnosis and response.
 
----
-
-### **B — Behavior**  
+## **Behavior**  
 I conducted a **deep‑dive analysis** to identify where AI could create maximum operational leverage and defined four core use cases:
 
 - **Unified logs & metrics retrieval** — One AI query instead of navigating multiple screens  
@@ -37,9 +35,7 @@ My contribution included:
 
 This resulted in a **Network Intelligence Copilot** that diagnoses issues, surfaces anomalies, triggers workflows, and summarizes root cause through natural language.
 
----
-
-### **I — Impact**  
+## **Impact**  
 We launched the AI chatbot and validated its performance across real P1/P2 incidents.
 
 Key outcomes:
