@@ -66,14 +66,7 @@ This became the foundation for **predictive governance**, not reactive reporting
 
 ## ⭐ **Complexities & Ambiguities I Navigated**
 
-### **1. Internal resistance**  
-Product adoption and business value metrics were **not readily available**, and POs resisted adding them.
-
-### **2. Critical product list pushback**  
-Teams were uncomfortable with the idea that not all products would be tracked.
-
-### **3. Cost data validation issues**  
-Finance and engineering had discrepancies in cost attribution.
-
-### **4. Manual data sourcing**  
-All signals were manually sourced, creating reliability concerns.
+- Adoption and business value metrics were not readily available
+- Resistance to creating a critical product list
+- Cost data validation challenges
+- Manual data sourcing concerns
