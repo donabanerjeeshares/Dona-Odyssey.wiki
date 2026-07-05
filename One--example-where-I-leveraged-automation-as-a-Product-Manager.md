@@ -1,6 +1,6 @@
 ## ⭐ **SBI: Building the First Aggregated Product Scorecard for TSE**
 
-### **S — Situation**  
+### **Situation**  
 The **TSE Product Scorecard** lacked a unified, aggregated view of product performance.  
 Only **Cost of Ownership** was being reported, sourced from the Cost Intelligence Platform.  
 
@@ -19,7 +19,7 @@ This made governance slow, reactive, and incomplete.
 
 ---
 
-### **B — Behavior**  
+### **Behavior**  
 I was asked to define the aggregated scorecard — but instead of jumping into execution, I started by asking foundational questions:
 
 - **Why are product metrics missing?**  
@@ -43,7 +43,7 @@ I also challenged the assumption that “cost alone is enough,” pushing for a 
 
 ---
 
-### **I — Impact**  
+### **Impact**  
 Leadership agreed on several key shifts:
 
 - Not all products needed to be tracked — only **critical, high‑cost, high‑impact** ones  
@@ -64,7 +64,7 @@ This became the foundation for **predictive governance**, not reactive reporting
 
 ---
 
-## ⭐ **Complexities & Ambiguities I Navigated**
+### ⭐ **Complexities & Ambiguities I Navigated**
 - Adoption and business value metrics were not readily available
 - Resistance to creating a critical product list
 - Cost data validation challenges
