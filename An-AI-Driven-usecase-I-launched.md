@@ -18,8 +18,6 @@ Key outcomes include:
 ### **Success Metrics**  
 I measured success through MTTR reduction, number of incidents autonomously resolved, Copilot adoption rate, RCA accuracy, and reduction in escalations.
 
----
-
 ## **2. Problem Discovery and Customer Understanding**
 
 ### **Customer Pain Points**  
@@ -30,8 +28,6 @@ I focused on IT engineers, SREs, service owners who needed fast insights, and cu
 
 ### **Incident Workflow**  
 The existing workflow involved a customer raising an issue, SREs performing manual log review, cross team coordination, hypothesis testing, remediation execution, and slow communication drafting. This validated the need for automation.
-
----
 
 ## **3. AI Architecture and Layering**
 
@@ -47,8 +43,6 @@ Copilot provided human in the loop assistance. It interpreted the blast radius, 
 ### **Agentic AI**  
 Agentic AI validated the outage, checked backup availability, and determined whether failover could be triggered. It executed actions autonomously through predefined workflows.
 
----
-
 ## **4. End to End Workflow Integration**
 
 ### **Unified Output**  
@@ -59,8 +53,6 @@ Logs and telemetry flowed into the AI engine.
 Generative AI interpreted them.  
 Copilot contextualized them.  
 Agentic AI acted on them.
-
----
 
 ## **Decision Logic**
 
@@ -82,8 +74,6 @@ I used this mapping to prevent unintended consequences.
 ### **Safety Check**  
 I ensured reversibility, compliance, and approval requirements before any autonomous action.
 
----
-
 ## **Execution Flow**
 
 Did a rule trigger fire  
@@ -97,8 +87,6 @@ Is it safe to act
 If yes the system remediates automatically  
 If no it waits or requests human approval  
 
----
-
 ## **Technical Details**
 
 - Linux based cloud containers  
@@ -109,8 +97,6 @@ If no it waits or requests human approval
 - Generative AI, conversation AI, automation AI  
 
 The model ran entirely in the cloud because network observability required large scale inference and centralized processing.
-
----
 
 ## **5. Risk, Safety and Governance**
 
@@ -126,8 +112,6 @@ Humans intervened when confidence was low or remediation was high risk.
 ### **Auditability**  
 Every AI insight, recommendation, and action was logged with timestamps, reasoning, and verification steps.
 
----
-
 ## **6. Execution, Roadmap and Prioritization**
 
 ### **MVP Definition**  
@@ -138,8 +122,6 @@ RCA generation → Copilot assistance → safe mode automation → full agentic 
 
 ### **Cross Functional Alignment**  
 I aligned network engineering, AI and ML teams, SREs, and product stakeholders through shared KPIs, incident simulations, and iterative rollout.
-
----
 
 ## **7. Scenario Based Example: Texas FC Outage**
 
